@@ -37,7 +37,7 @@ chrono = { version = "0.4.41", features = ["serde"] }
 clap = { version = "4.5.42", features = ["derive"] }
 config = "0.15.13"
 dotenv = "0.15.0"
-ffmpeg-next = "8.0.0"
+ffmpeg-next = "9.0.0"
 futures = { version = "0.3.31", features = ["alloc"] }
 human_bytes = "0.4.3"
 librqbit = "8.1.1"
