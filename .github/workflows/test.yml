@@ -147,7 +147,7 @@ jobs:
                   toolchain: stable
                   components: llvm-tools-preview
             - name: cargo install cargo-llvm-cov
-              uses: taiki-e/install-action@7a562dfa955aa2e4d5b0fd6ebd57ff9715c07b0b # tag=v2.73.0
+              uses: taiki-e/install-action@288e746965032cfcc232e09af2daf5f23c14d780 # tag=v2.86.1
               with:
                   tool: cargo-llvm-cov
             - name: cargo generate-lockfile
