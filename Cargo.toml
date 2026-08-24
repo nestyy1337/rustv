@@ -40,7 +40,7 @@ dotenv = "0.15.0"
 ffmpeg-next = "8.0.0"
 futures = { version = "0.3.31", features = ["alloc"] }
 human_bytes = "0.4.3"
-librqbit = "8.1.1"
+librqbit = "9.0.1"
 quick-xml = { version = "0.38.3", features = ["serialize"] }
 rand = "0.9.2"
 regex = "1.12.2"
