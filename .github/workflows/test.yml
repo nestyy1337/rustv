@@ -30,7 +30,7 @@ jobs:
               with:
                   submodules: true
             - name: Install ${{ matrix.toolchain }}
-              uses: dtolnay/rust-toolchain@3c5f7ea28cd621ae0bf5283f0e981fb97b8a7af9 # branch=master
+              uses: dtolnay/rust-toolchain@d1031067263f94b142dd6c0ce24c5eb9d02d52a0 # branch=master
               with:
                   toolchain: ${{ matrix.toolchain }}
             - name: cargo generate-lockfile
@@ -73,11 +73,11 @@ jobs:
               with:
                   submodules: true
             - name: Install stable
-              uses: dtolnay/rust-toolchain@3c5f7ea28cd621ae0bf5283f0e981fb97b8a7af9 # branch=master
+              uses: dtolnay/rust-toolchain@d1031067263f94b142dd6c0ce24c5eb9d02d52a0 # branch=master
               with:
                   toolchain: stable
             - name: Install nightly for -Zminimal-versions
-              uses: dtolnay/rust-toolchain@3c5f7ea28cd621ae0bf5283f0e981fb97b8a7af9 # branch=master
+              uses: dtolnay/rust-toolchain@d1031067263f94b142dd6c0ce24c5eb9d02d52a0 # branch=master
               with:
                   toolchain: nightly
             - name: rustup default stable
@@ -105,7 +105,7 @@ jobs:
               with:
                   submodules: true
             - name: Install stable
-              uses: dtolnay/rust-toolchain@3c5f7ea28cd621ae0bf5283f0e981fb97b8a7af9 # branch=master
+              uses: dtolnay/rust-toolchain@d1031067263f94b142dd6c0ce24c5eb9d02d52a0 # branch=master
               with:
                   toolchain: stable
             - name: cargo generate-lockfile
@@ -142,7 +142,7 @@ jobs:
               with:
                   submodules: true
             - name: Install stable
-              uses: dtolnay/rust-toolchain@3c5f7ea28cd621ae0bf5283f0e981fb97b8a7af9 # branch=master
+              uses: dtolnay/rust-toolchain@d1031067263f94b142dd6c0ce24c5eb9d02d52a0 # branch=master
               with:
                   toolchain: stable
                   components: llvm-tools-preview
